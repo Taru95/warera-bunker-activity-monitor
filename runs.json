@@ -1,13 +1,5 @@
 [
   {
-    "at": "2026-10-28T20:46:24.615207+00:00",
-    "success": false,
-    "delivery_failed": true,
-    "total_events": 578,
-    "monitored_events": 4,
-    "regions": 742
-  },
-  {
     "at": "2026-10-29T01:33:04.395809+00:00",
     "success": false,
     "delivery_failed": true,
@@ -797,6 +789,14 @@
     "delivery_failed": true,
     "total_events": 586,
     "monitored_events": 5,
+    "regions": 742
+  },
+  {
+    "at": "2026-11-28T17:56:39.355330+00:00",
+    "success": false,
+    "delivery_failed": true,
+    "total_events": 605,
+    "monitored_events": 4,
     "regions": 742
   }
 ]
